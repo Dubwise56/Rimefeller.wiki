@@ -14,7 +14,7 @@ Now you have a tank of the black stuff you need to refine it into chemfuel, rese
 ## Refineries
 Now that you have a supply of chemfuel stored in tanks, you can start using it to produce materials. All of the refinery buildings require an adjacent unloading bay where it can dump the product to be stored or hauled away, the stockpile priority of these unloading bays can be changed. Autoclaves are manually loaded and unloaded by hand.
 
-![](https://i.imgur.com/IEIqOUD.gif)
+![](https://i.imgur.com/lVhkis6.gif)
 
 Synthylene is the first material available, it can be used to make anything that can be made from wood, its weak and light, so its great for furniture, internal doors and walls, and you can make fancy synthetic floors with it, and it can also be made in a selection of colours.
 
