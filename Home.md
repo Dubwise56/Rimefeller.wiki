@@ -8,6 +8,8 @@ Build a crude oil storage tank and pipe it to the derrick.
 ### Important! The well needs to be drilled! this is a construction job that can be done by multiple colonists, click the derrick to see the progress, it requires steel as fuel during this phase..
 Once the well is drilled you will see a pressure value falling quickly, this will slow down and provide a fairly constant rate, you can switch off the well to allow pressure to build back up again, it will also rise when there is no space left in your tanks.
 
+![](https://i.imgur.com/p9Pvq2e.gif)
+
 ## Crude to Fuel
 Now you have a tank of the black stuff you need to refine it into chemfuel, research and build a crude cracker, and build fuel storage tanks, pipe everything together, then a crafter is required to man the resource console and then the cracker will start to produce fuel, adjust the power setting on the cracker to match your power and crude oil capacities. You can use the pump and siphon buildings, to pump or siphon chemfuel, into or out of the tanks, from there you can use chemfuel for anything that you normally would.
 
