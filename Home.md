@@ -28,3 +28,11 @@ Plasteel can be manufactured in the same way as synthamide composite, by setting
 
 ## Power
 You can build chemfuel power plants which pipe directly into the chemfuel storage tanks, these provide the same amount of power, and fuel burning rate, as 5 standard chemfuel generators, but in a smaller package and with no manual refuelling required, they are however quite noisy.
+
+If you have enjoyed the content i have added to the game over the years please consider showing support
+
+[![Foo](https://i.imgur.com/v2Jk4qf.png)](paypal.me/dubwise56)
+
+[![Foo](https://i.imgur.com/h2zFmKV.png)](https://ko-fi.com/T6T6MYO0)
+
+[![Foo](https://i.imgur.com/5Szqiqo.png)](https://www.patreon.com/dubwise56)
